@@ -1,13 +1,18 @@
 ## Summary
-<!-- Describe the changes made in this pull request -->
 
-## Type of Change
-- [ ] Bug fix
-- [ ] New feature
-- [ ] Documentation update
-- [ ] Refactor / Chore
+<!-- What changed, why, and which user-facing or operational behavior is affected? -->
 
-## Checklist
-- [ ] My changes follow the project guidelines
-- [ ] I have tested these changes locally
-- [ ] Related documentation has been updated (if applicable)
+## Validation
+- [ ] Relevant automated tests, builds and security checks passed for this exact revision.
+- [ ] Dependency and generated-file changes are reproducible and lockfiles are consistent.
+- [ ] Compatibility with OEnd, Omy and OPoint is verified where affected.
+
+<!-- List commands, test results, CI links and unverified behavior. Mark non-applicable items explicitly. -->
+
+## Safety and rollout
+- [ ] No secrets, signing keys, account data or production credentials are included.
+- [ ] Data migrations and external side effects are isolated, reviewed and reversible where possible.
+- [ ] Production deployment, release publication, resource retirement and repository archival are individually gated.
+- [ ] Documentation and migration/rollback guidance are updated where applicable.
+
+<!-- Describe the affected environments; note any remaining blockers. -->
