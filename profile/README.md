@@ -4,9 +4,7 @@ Otya builds practical digital services for its own business and customers in Uga
 
 - **[Otya](https://otya.site)** — the public customer experience, including the shop, customer accounts and support. The native customer application is a planned product, not yet an announced release.
 - **Atlas** (formerly OPoint) — private business operations for authorized company staff, including retail, inventory and reconciliation.
-- **O** — private owner operations and AI assistance; never a customer account privilege.
-- **[Space](https://space.otya.site)** — the existing secure Otya account environment.
-- **[OHub](https://otya.site/docs)** — developer and product documentation.
+Only Otya and Atlas are application products. O is the internal owner intelligence capability, with a planned owner-only Atlas entry point after security validation. [Space](https://space.otya.site) is an account web surface; [OHub](https://otya.site/docs) is documentation. Neither is a third application.
 
 Otya is the public umbrella brand. For the current legal entity and registration status, see the [company page](https://otya.site/company).
 
