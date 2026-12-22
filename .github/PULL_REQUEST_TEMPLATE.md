@@ -17,6 +17,14 @@
 
 <!-- For non-UI changes, mark these not applicable and explain why. Link screenshots or test evidence where appropriate. -->
 
+## Integration and release evidence
+- [ ] Cross-repository API response fields, immutable release identity, and consumer parsing were tested together or against the same contract.
+- [ ] External submissions distinguish requested, accepted, pending, failed and independently confirmed outcomes. Ambiguous outcomes are not blindly retried.
+- [ ] If distributing binaries, the exact source revision, signing identity, ABI, checksum and approved release are verified; access and notification audiences are separate.
+- [ ] If touching authentication or communications, duplicate submission, expiry, rate limits and recovery paths are tested without weakening required factors.
+
+<!-- Mark non-applicable items explicitly. Provider acceptance is not device installation, email inbox placement or verified payment settlement. -->
+
 ## Safety and rollout
 - [ ] No secrets, signing keys, account data or production credentials are included.
 - [ ] Data migrations and external side effects are isolated, reviewed and reversible where possible.
