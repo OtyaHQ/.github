@@ -12,7 +12,7 @@ Otya is the public umbrella brand. For the current legal entity and registration
 
 ## Omy Play transition
 
-Omy Play is in controlled retirement and is no longer an active product direction. Existing users may consult [legacy product information](https://otya.site/omy-play) and [support](https://otya.site/help). Retirement does not imply deletion of users' accounts, local files, historical releases or records. The new Otya customer application is a separate product, not a media-player upgrade.
+Omy Play is in controlled retirement and is no longer an active product direction. Existing users may contact [Otya support](https://otya.site/help) about their accounts and legacy use. Retirement does not imply deletion of users' accounts, local files, historical releases or records. The new Otya customer application is a separate product, not a media-player upgrade.
 
 ## Engineering
 
