@@ -5,7 +5,7 @@
 ## Validation
 - [ ] Relevant automated tests, builds and security checks passed for this exact revision.
 - [ ] Dependency and generated-file changes are reproducible and lockfiles are consistent.
-- [ ] Compatibility with OEnd, Omy and OPoint is verified where affected.
+- [ ] Compatibility with OEnd, OID, Atlas and the Otya customer application is verified where affected; retained legacy paths are checked when relevant.
 
 <!-- List commands, test results, CI links and unverified behavior. Mark non-applicable items explicitly. -->
 
@@ -29,6 +29,8 @@
 - [ ] No secrets, signing keys, account data or production credentials are included.
 - [ ] Data migrations and external side effects are isolated, reviewed and reversible where possible.
 - [ ] Production deployment, release publication, resource retirement and repository archival are individually gated.
+- [ ] Affected data has verified recovery evidence; archive integrity alone is not restore certification.
+- [ ] Payment/provider activation remains disabled unless separately approved; no customer or financial data is used in automated tests.
 - [ ] Documentation and migration/rollback guidance are updated where applicable.
 
 <!-- Describe the affected environments; note any remaining blockers. -->
