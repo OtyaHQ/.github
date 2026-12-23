@@ -2,8 +2,8 @@
 
 Otya builds practical digital services for its own business and customers in Uganda.
 
-- **[Otya](https://otya.site)** — the public customer experience, including the shop, customer accounts and support. Otya Client is the sole planned Android application; no verified APK has been announced.
-- **Atlas** — private web-only business operations for authorized company staff, including retail, inventory and reconciliation.
+- **[Otya](https://otya.site)** — the public information, shop information, support and verified-download website. **Otya Client** is the sole planned customer Android application; no verified APK has been announced.
+- **Atlas Web** — private staff and management website for business operations for authorized company staff, including retail, inventory and reconciliation.
 Only Otya and Atlas are application products. O is the internal owner intelligence capability, with a planned owner-only Atlas entry point after security validation. [Space](https://space.otya.site) is an account web surface; [OHub](https://otya.site/docs) is documentation. Neither is a third application.
 
 Otya is the public umbrella brand. For the current legal entity and registration status, see the [company page](https://otya.site/company).
@@ -16,7 +16,7 @@ The retired media application is no longer an active product direction. Existing
 
 | Repository | Responsibility |
 | --- | --- |
-| [OEnd](https://github.com/OtyaHQ/OEnd) | Shared identity integrations, public customer experience and owner tooling |
+| [OEnd](https://github.com/OtyaHQ/OEnd) | Shared identity integrations, Otya Client, public information/download website and owner tooling |
 | [Atlas-Otya](https://github.com/OtyaHQ/Atlas-Otya) | Private Atlas web workspace and business backend |
 | [.github](https://github.com/OtyaHQ/.github) | Organization profile and contribution standards |
 

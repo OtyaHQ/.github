@@ -12,7 +12,7 @@ This is a proposed organization-wide source policy, not an infrastructure change
 
 ## Business scope and dependency removal
 
-- Only Otya (public customer experience) and Atlas (private company operations) are application products. OID, OEnd, OBackup, O, OHub and Space are supporting capabilities; OWeb and OPoint are compatibility implementation identifiers, not additional products.
+- Only Otya Client (customer application) and Atlas Web (private staff and management website) are application products. The public Otya website provides information, support and approved Otya Client downloads; never distribute legacy staff or media APKs as Otya Client. OID, OEnd, OBackup, O, OHub and Space are supporting capabilities; OWeb and OPoint are compatibility implementation identifiers, not additional products.
 - Retired media functionality must not be reactivated by a leftover route, binding, queue or build. Existing account access, privacy, deletion, legacy support and historical recovery records remain protected.
 - Retain dependencies required for identity/security, customer service, audited financial operations, Uganda provider contracts, backup and recovery. Remove unused code, dependencies and credentials only after source/reference checks, usage review, independent restoration and appropriate authorization. Preserve migration history and required financial records.
 - A company-owned installation must not require Cloudflare or AWS credentials for locally rehearsed identity, records and read-only Atlas recovery. Cloudflare may remain the edge/hosting provider; AWS remains limited to the MTN/Airtel connector. External carrier connectivity, DNS, internet transit, mail delivery and regulatory services cannot be assumed replaceable by local software.
